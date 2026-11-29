@@ -1590,3 +1590,80 @@ and performing (7.16 then 3.21).
 **No ABO raises.** At 41% of the day nothing was near its cap (Just Released
 `$5.10`/`$15`, Retargeting `$11.26`/`$25`). Today tracking 1.87 real ROAS on
 `$181` - below the 2.06 average.
+
+## Nov 29, 9:46-10:21am - George's 14 changes (from the Meta activity log)
+
+Pulled from `ads_account_get_activity_logs`, all by George via Power Editor.
+
+| Time | Object | Change |
+| --- | --- | --- |
+| 9:46 | **BF MC1** | paused ads `BF-01-v2` and `BF-08-v2` |
+| 9:58 | **Cozy Mystery Catalog** | budget `$30` -> **`$25`** |
+| 10:01 | **Scaling Campaign** | paused ad `...098746577` |
+| 10:02 | **Scaling Campaign** | paused ad `...484746577` |
+| 10:02 | **Scaling Campaign** | budget `$50` -> **`$25`** |
+| 10:05 | **COST CAP BF 11/27** | budget `$25` -> **`$75`** |
+| 10:06 | **BID CAP BF 11/27** | **campaign OFF** (was `$50`) |
+| 10:11 | **Ad Set 26** | paused ads `80_Navy` and `77_Black` |
+| 10:17 | **Just Released** | budget `$15` -> **`$25`** |
+| 10:19 | **BF MC2** | budget `$30` -> `$15`, paused ad `BF-14-v2` |
+| 10:20 | **BF MC2** | budget `$15` -> **`$20`** |
+| 10:21 | **BF MC1** | budget `$75` -> **`$40`** |
+
+Note: George recalled Scaling as `$75` -> `$25`; the log records **`$50` -> `$25`**.
+`BID CAP BF 11/27` (the new 11/27 campaign) is the one turned off - **`Bid Cap
+11/19` is a different campaign and remains active**, correctly, after three
+strong days.
+
+### Budget arithmetic
+
+| Cuts | | Raises | |
+| --- | --- | --- | --- |
+| BID CAP campaign off | **-`$50`** | COST CAP `$25`->`$75` | **+`$50`** |
+| BF MC1 `$75`->`$40` | -`$35` | Just Released `$15`->`$25` | +`$10` |
+| Scaling `$50`->`$25` | -`$25` | | |
+| BF MC2 `$30`->`$20` | -`$10` | | |
+| Catalog `$30`->`$25` | -`$5` | | |
+| **Total** | **-`$125`** | **Total** | **+`$60`** |
+
+**Net budget freed: `$65`/day. Net spend effect: ~`-$118`/day**, because several
+cut ad sets were over-delivering their budgets on Nov 28 (BID CAP `$49.93`,
+Scaling `$44.32`, Catalog `$30.90`) and the paused ads stop their ad sets
+spending at all. Expected landing: ~`$640`/day from Nov 28's `$760`.
+
+### Four flags raised
+
+**1. BF MC1 holds `$40` with no working ad.** Both named ads paused at 9:46,
+budget set to `$40` at 10:21. `$40` is the right number - it is roughly the
+`$35` the saturation analysis called for - but with `BF-01-v2` off the budget
+idles or feeds an unproven ad. **Recommendation: restore `BF-01-v2`.** Two-day
+combined: `$101.77`, 8 purchases, `$301.56`, **2.96 ROAS**.
+
+**2. BF MC2 holds `$20` with `BF-14-v2` paused.** Here the ad cut is sound -
+its spend barely moved (`$24.84` -> `$27.84`) while ROAS went 4.21 -> 0, so this
+is genuine decay, not saturation. But the `$20` has nothing to spend on.
+**Set MC2 to `$0` or pause the ad set.**
+
+**3. The Scaling ad cuts came out inverted** against the stated intent ("turned
+off the 2 that were not performing and had high cpc"). Nov 28 actuals:
+
+| Ad | CPC | ROAS | Action |
+| --- | --- | --- | --- |
+| `...744746577` | **`$1.25`** | 3.02 | **kept** |
+| `...484746577` | `$0.75` | **0** | cut - correct |
+| `...098746577` | `$0.75` | **3.59** | **cut - was performing** |
+
+The highest-CPC ad was kept and a 3.59-ROAS ad was cut. **Recommend restoring
+`...098746577`.**
+
+**4. COST CAP `$25` -> `$75` (+200%) is the riskiest change.** Evidence base is
+one full day (7.16) plus a partial (3.21). Historically his cost caps **overshoot
+target by 105-130%**, so a `$20` target lands at `$21-26` CPA; at `$75`/day that
+implies ~1.3-1.5 ROAS if it scales linearly. `$30` was the recommendation.
+**Check the same evening, not the next morning - step back to `$40` if CPA
+passes `$22`.**
+
+Also noted: **Just Released `$15` -> `$25` is +67% on an ad set whose log entry
+carries `last_learning_exit`** - it had exited learning, so this size of raise
+risks a reset. Justified on performance (5.51 ROAS on `$22.65`, over its `$15`
+cap); `$20` would have been the safer step. Watch for a learning reset.
