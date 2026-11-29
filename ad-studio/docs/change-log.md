@@ -1471,3 +1471,122 @@ this is not working, and its demand has somewhere better to go.
 
 New cap campaigns after two days: cost cap `$20.68` / **0 purchases**; new bid
 caps `$13.63` / **0 purchases**. Hold through Monday before judging.
+
+## Nov 28 - the overspend day, and the saturation lesson
+
+**`$760.03` spend (a record) · 39 orders · `$1,750.14` · real ROAS 2.30 ·
+CPA `$19.49`.** Meta: 32 purchases / `$1,459.87` (1.92), capturing **82%**.
+
+| | Spend | Orders | Revenue | Real ROAS | CPA |
+| --- | --- | --- | --- | --- | --- |
+| **Nov 27** | `$628.62` | **50** | **`$2,194.17`** | **3.49** | **`$12.57`** |
+| **Nov 28** | **`$760.03`** | 39 | `$1,750.14` | 2.30 | `$19.49` |
+
+**`$131` more spend bought `$444` less revenue and 11 fewer orders.** 2.30 still
+beats the 2.06 90-day average, so the day was profitable on average - but the
+marginal dollar was waste. Average profitable, margin negative.
+
+### George cut 2 ads in BF MC1. He read a real signal; the diagnosis was budget.
+
+`BF-01-v2` over two closed days:
+
+| Day | MC1 budget | Ad spend | Purch | ROAS | CPA |
+| --- | --- | --- | --- | --- | --- |
+| Nov 27 | `$50` | `$31.70` | 5 | **6.62** | **`$6.34`** |
+| Nov 28 | **`$75`** | **`$70.07`** | 3 | **1.31** | `$23.36` |
+
+MC1 was raised `$50` -> `$75`. The ad's spend went `$31.70` -> `$70.07` (2.2x)
+and its ROAS fell 80%.
+
+**This is saturation, not creative fatigue** - the same curve as S3 on Nov 24
+(`$120` at 3.30 -> `$200` at 1.59). At `$31`/day the ad reaches buyers who
+convert; at `$70`/day it must reach 2.2x the audience and the marginal audience
+does not buy.
+
+Combined: `$101.77` -> 8 purchases, `$301.56` = **2.96 ROAS**. Still one of the
+account's best assets.
+
+**Consequence of the cut:** MC1 sat at `$75` today with its engine off -
+`$20.32` spent, **zero purchases, zero ATC**. Budget flowed to the weak ads
+(`BF-08-v2`: `$4.87`, nothing, on Nov 27).
+
+> **Recommendation: restore `BF-01-v2` and cut MC1 to `$35`** - the condition
+> under which it returned 6.62.
+
+> **FOURTH PART OF THE RULE: when a single-ad ad set's ROAS collapses right
+> after a budget raise, suspect saturation before fatigue.** Check the ad's
+> own spend across the two days. If its spend roughly doubled, lower the budget
+> and keep the ad; do not kill a proven creative for a budget mistake.
+
+### The S3 - Copy cut recommendation was wrong
+
+| | Nov 27 | Nov 28 |
+| --- | --- | --- |
+| S3 | `$155.09`, 10 purch, **2.88** | `$151.26`, 6 purch, **1.63** |
+| S3 - Copy | `$162.60`, 4 purch, **0.88** | `$153.25`, 6 purch, **1.43** |
+
+Main ads on Nov 28: S3's `3.3` at **1.68**, S3 - Copy's `3.2` at **1.68** -
+identical. The "dedupe dooms S3 - Copy" argument rested on one bad day;
+S3 - Copy recovered while S3 declined. George only cut it to `$150`, not `$60`,
+which was the better call.
+
+**What does hold:** S3 - Copy's **duplicate `3.3`** is dead over two full days -
+`$44.69`, **zero purchases, zero ATC**.
+
+**The actual problem is the pair:** `$304.51` (40% of the day) for 12 purchases
+= **`$25.38` CPA at 1.53 combined ROAS.** Both now sit below breakeven.
+
+### Nov 28 winners
+
+| | Spend | Purch | ROAS |
+| --- | --- | --- | --- |
+| **`$20` cost cap** | `$21.69` | 3 | **7.16** |
+| **Just Released** | `$22.65` | 2 | **5.51** (19 ATC, over its `$15` cap) |
+| Retargeting | `$20.93` | 1 | 4.30 |
+| **$28 (11/19)** | `$29.60` | 2 | **3.13** |
+| Ad Set 20 | `$39.28` | 3 | 3.10 |
+| Scaling Campaign (reactivated) | `$44.32` | 2 | 2.40 |
+
+**The cost cap prediction was wrong.** I said cost cap was structurally the
+worse tool and to expect 1.8-1.9. It delivered **7.16** on Nov 28 and **3.21**
+today. The `$20` rung took 96% of its CBO, as predicted - but the result was the
+opposite of forecast.
+
+**Ad `1` in Ad Set 20 - a kill recommendation three times over - did `$8.85` ->
+2 purchases, `$86.76`, 9.80 ROAS.** Best ad in that ad set.
+
+**`$28` (Bid Cap 11/19) third consecutive strong day.** The twice-repeated kill
+recommendation was wrong; George's refusal was right.
+
+### The bid cap question is answered: `$31` loses money
+
+The `$31` rung finally delivered - `$38.84`, 1 purchase, **0.90 ROAS**. This
+confirms the Nov 27 projection that caps above ~`$30` run underwater at this
+AOV. CBO funnelled into the top rung exactly as predicted. **Drop the `$31`
+rung** and let `$30`/`$28` take the budget.
+
+### Nov 28 zero-purchase spend
+
+`$31` cap `$38.84` (0.90) · BF MC2 `$27.96` (**0**, was 3.99 Friday, CPC
+`$0.56`->`$1.55`) · BF Grids `$23.45` (**0**, 7 ATC) · Grid 2 `$21.94` (**0**) ·
+BF Frame `$18.83` (**0**, George paused the campaign - correct).
+**`$131` for one purchase.**
+
+### Decisions Nov 29 (~`$190`/day cut)
+
+| Ad set | From | To | Why |
+| --- | --- | --- | --- |
+| **BF MC1** | `$75` | **`$35`** | + restore `BF-01-v2` |
+| **S3** | `$150` | **`$110`** | 2.88 -> 1.63 |
+| **S3 - Copy** | `$150` | **`$110`** | + kill duplicate `3.3` |
+| **BF MC2** | `$30` | **`$12.50`** | `$27.96` for zero |
+| **Grid 2** | `$25` | **`$12.50`** | `$21.94` for zero |
+| **BF Grids** | `$25` | **`$12.50`** | `$23.45` for zero, two days |
+| **`$31` rung** | - | **drop** | 0.90 ROAS |
+
+**One raise: cost cap campaign `$20` -> `$30`** - the only thing both capping
+and performing (7.16 then 3.21).
+
+**No ABO raises.** At 41% of the day nothing was near its cap (Just Released
+`$5.10`/`$15`, Retargeting `$11.26`/`$25`). Today tracking 1.87 real ROAS on
+`$181` - below the 2.06 average.
