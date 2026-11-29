@@ -1667,3 +1667,37 @@ Also noted: **Just Released `$15` -> `$25` is +67% on an ad set whose log entry
 carries `last_learning_exit`** - it had exited learning, so this size of raise
 risks a reset. Justified on performance (5.51 ROAS on `$22.65`, over its `$15`
 cap); `$20` would have been the safer step. Watch for a learning reset.
+
+### CORRECTION to flag 3 above - the Scaling ad cuts were right
+
+The "inverted cuts" criticism was **wrong**. It judged the two paused ads on
+**Nov 28 closed-day ROAS**; George judged them on **Nov 29 live allocation**,
+which is the figure that governs where the next dollar goes in a CBO.
+
+Nov 29 at ~10am, Scaling Campaign ad level:
+
+| Ad | Status | Spend today | Impr | Clicks | ATC |
+| --- | --- | --- | --- | --- | --- |
+| `...098746577` | paused by George | **`$11.32`** | 891 | 4 | **0** |
+| `...484746577` | paused by George | **`$6.72`** | 517 | 2 | **0** |
+| `...744746577` | kept | **`$0.54`** | 36 | 0 | 0 |
+| `...221446746577` | kept | `$0.17` | 10 | 0 | 0 |
+
+**`$18.04` was going into two ads with zero add-to-carts while the ad that made
+the previous day's sales (3.02 ROAS) received `$0.54`.**
+
+> **In a CBO there are no ad-level budgets, so pausing the budget-hogging ads is
+> the ONLY lever to redirect spend to a specific ad.** This is the same
+> concentration mechanism documented at ad-set level (89-96% to one ad set in
+> all four legacy bid cap campaigns), applied one level down.
+
+> **Which number to use for which question:** yesterday's ROAS tells you which
+> ad **converted**. Today's spend share tells you where the **next dollar**
+> goes. Allocation decisions need the second; this log used the first and got it
+> wrong.
+
+**Caveat on reading the result:** the campaign was cut `$50` -> `$25` in the same
+session and `$18.75` was already spent, leaving `...744746577` only ~`$6.25` of
+headroom for the rest of Nov 29. **Judge this tomorrow on a full `$25` day.** If
+it is still starved with only one competing ad, the cause is that ad's own
+auction performance, not the allocation.
