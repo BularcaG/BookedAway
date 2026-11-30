@@ -1701,3 +1701,112 @@ session and `$18.75` was already spent, leaving `...744746577` only ~`$6.25` of
 headroom for the rest of Nov 29. **Judge this tomorrow on a full `$25` day.** If
 it is still starved with only one competing ad, the cause is that ad's own
 auction performance, not the allocation.
+
+## Nov 29 (Sun) FINAL and the Cyber Monday open
+
+**`$783.59` spend (new record) · 53 orders · `$2,151.32` · real ROAS 2.75 ·
+CPA `$14.78`.** Meta: 45 purchases / `$1,852.46` (2.36), capturing **85%**.
+
+| | Spend | Orders | Revenue | Real ROAS | CPA |
+| --- | --- | --- | --- | --- | --- |
+| Nov 27 (Fri) | `$629` | 50 | `$2,194` | 3.49 | `$12.57` |
+| Nov 28 (Sat) | `$760` | 39 | `$1,750` | 2.30 | `$19.49` |
+| **Nov 29 (Sun)** | **`$784`** | **53** | **`$2,151`** | **2.75** | **`$14.78`** |
+
+Highest order count of the week, and better than Saturday on every measure
+despite `$24` more spend.
+
+### THE KEY FINDING: S3 and S3 - Copy swapped places completely
+
+| | Nov 27 | Nov 28 | **Nov 29** |
+| --- | --- | --- | --- |
+| **S3 - Copy** | 0.88 | 1.43 | **4.08** - 15 purch, `$634.07` |
+| **S3** | 2.88 | 1.63 | **1.32** - 5 purch |
+
+S3 - Copy was the account's best ad set on Nov 29: `$155.25`, **15 purchases**,
+23 ATC, 23 checkouts, `$0.53` CPC, `$8.22` CPM.
+
+**No changes were made to either ad set between Nov 27 and Nov 29.** Same
+creative family, same `$150` budget, and they inverted.
+
+> **STANDING RULE: at this spend level the account's day-level ROAS is
+> noise-dominated. S3 and S3 - Copy cannot be judged on one day, and probably
+> not on two.** A 0.88 and a 4.08 from the same ad set three days apart is the
+> proof. Judge the big ad sets on 3-5 day rolling windows only.
+
+### Third strike on cut recommendations
+
+| Thing I said to cut | George's call | What happened |
+| --- | --- | --- |
+| `Bid Cap 11/19` ($28) | kept | 6.40, 3.13, **3.94** - three strong days |
+| Ad `1` (Ad Set 20) | kept | reached **9.80 ROAS** |
+| **S3 - Copy** | kept at `$150` | **4.08, best ad set on Nov 29** |
+
+All three were called on one or two bad days. George's "I never stop what is
+working" instinct has now beaten the analysis three times. **Weight his
+reluctance heavily on anything with a prior good day.**
+
+### The cost cap raise worked - another wrong forecast
+
+George's `$25` -> `$75` (+200%), flagged as the riskiest change of Nov 29:
+
+| Rung | Spend | Purch | ROAS |
+| --- | --- | --- | --- |
+| **`$20`** | `$34.13` | 4 | **6.43** |
+| `$18` | `$25.98` | 1 | 1.42 |
+| **`$16`** | `$5.99` | 1 | **5.09** |
+| **Campaign** | **`$66.10`** | **6** | **4.34** |
+
+Projection was 1.3-1.5; it returned **4.34** on 88% of the new budget. It also
+spread across all three rungs rather than concentrating 96% into the top one, so
+**the top-rung concentration pattern is not universal for cost cap CBOs.**
+
+**BF MC2 at `$20` returned 6.96 on `$26.65`** - the recommendation had been to
+take it to `$0`.
+
+### Nov 29 zero-purchase spend
+
+Ad Set 20 **`$58.20`** (2 ATC) · BF Grids `$30.31` · Grid 2 `$26.64` ·
+BF Mix `$25.56` (10 ATC) · Ad Set 26 `$16.89` · Ad Set 27 `$13.67`.
+**`$171.27` = 22% of the day for nothing.**
+
+**Caveat: six budgets were changed mid-day on Nov 29**, so spend-vs-budget
+readings for that date are unreliable (MC1 shows `$56.53` on a `$40` budget only
+because the day opened at `$75`). Use the following day's pacing instead.
+
+### Nov 30 (Cyber Monday) open - genuinely slower
+
+`$127.72` spent by 9:48am · **4 orders · `$133.45` · 1.04 real ROAS.**
+
+| | Spend | Orders | Revenue | ROAS |
+| --- | --- | --- | --- | --- |
+| Nov 27 @ 9:11 | `$83` | 11 | `$424` | 5.09 |
+| Nov 28 @ 9:44 | `$168` | 11 | `$390` | 2.31 |
+| Nov 29 @ 9:57 | `$181` | 8 | `$339` | 1.87 |
+| **Nov 30 @ 9:48** | `$128` | **4** | **`$133`** | **1.04** |
+
+16-22% of a day's revenue has landed by this hour all week, which projects today
+to **`$600-830`** against spend pacing to ~`$550-650` - about **1.0-1.5 ROAS**,
+the worst day in a week.
+
+**Not acted on, for two reasons:** Cyber Monday is normally the largest online
+day of the year, and his Mondays are not weak (Nov 23: 27 orders, `$1,213`,
+3.04). Morning ROAS also understated the full day on both Nov 28 and Nov 29.
+
+> **Checkpoint set: by 2pm Chicago, ~15 orders / ~`$550`** is the pace for a
+> `$1,500` day. Materially below that means the Cyber Monday lift is not coming,
+> and the cuts happen then.
+
+### Recommendations Nov 30
+
+**Cut (two closed days, zero purchases each):** BF Grids `$25` -> `$0`
+(`$53.76`, 0) · Grid 2 `$25` -> `$0` (`$48.58`, 0).
+
+**Halve:** Ad Set 20 `$50` -> `$25` - biggest single waste yesterday (`$58.20`,
+0) but did 3.10 on Nov 28, so it fails the two-bad-days test for a full cut.
+
+**Raise:** cost cap campaign `$75` -> `$90` (4.34 on 88% of budget) ·
+BF MC2 `$20` -> `$26` (6.96 on `$26.65`).
+
+**Hold:** BF MC1 at `$40` - its 2.56 came on `$56.53` inflated by the `$75`
+morning, so it is untested at a clean `$40`.
