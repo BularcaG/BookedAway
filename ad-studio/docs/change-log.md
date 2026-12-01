@@ -1917,3 +1917,100 @@ with it.
 
 **Hold:** Grid 2 `$25` (3.62) · Just Released `$25` (2.61) · BF Mix `$25` (2.31)
 · Retargeting `$25` (1.28, marginal) · Ad Set 27 `$12.50` (mixed: 0, 2.22, 0).
+
+## Dec 1 - the S3-Copy scaling experiment: analysis and design
+
+George's changes today: cost caps `$150` -> `$100`; Scaling and Cozy Mystery
+Catalog kept (good ROAS today); **BF Mix turned off** (Black Friday-specific,
+fine Nov 30 but bad CPC/CTR today). Then proposed **doubling S3 - Copy
+`$150` -> `$300`** as a deliberate ceiling experiment.
+
+### His premise on the ad is correct
+
+Lifetime, ad level:
+
+| Ad | Ad set | Created | Spend | Purch | **ROAS** | CPA | Engagement | Reactions | Comments | Saves |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **`3.2`** | S3 - Copy | Oct 29 | **`$3,380`** | **181** | **2.18** | `$18.67` | **5,877** | **1,700** | 58 | **63** |
+| `3.3` | S3 | Sep 29 | `$2,566` | 137 | 2.12 | `$18.73` | 4,541 | 1,493 | **79** | 49 |
+
+`3.2` edges it on ROAS, and the stronger point George did not make: **it absorbed
+`$3,380` in 33 days (`$102`/day) vs `3.3`'s `$2,566` in 63 days (`$41`/day)** -
+2.5x the demonstrated daily volume tolerance at a slightly better return. His
+engagement claim checks out.
+
+**It is genuinely capping:** `$162.60`, `$153.25`, `$155.25`, `$158.55` against a
+`$150` budget - 105% average.
+
+### But on 7 days it ranks 10th of 12
+
+Nov 24-30 by ad set:
+
+| Ad set | Spend | Purch | **ROAS** | CPA | Budget |
+| --- | --- | --- | --- | --- | --- |
+| **`$20` cost cap** | `$131` | 9 | **3.42** | **`$14.56`** | CBO |
+| **BF MC1** | `$192` | 15 | **3.16** | **`$12.77`** | **PAUSED** |
+| **BF MC2** | `$96` | 7 | **3.03** | `$13.68` | **PAUSED** |
+| **Just Released** | `$109` | 6 | **2.96** | `$18.16` | `$25` |
+| Retargeting | `$150` | 7 | 2.42 | `$21.37` | `$25` |
+| Catalog | `$173` | 9 | 2.07 | `$19.24` | CBO |
+| $28 (11/19) | `$204` | 8 | 2.05 | `$25.48` | CBO |
+| S3 | `$1,053` | 52 | 2.02 | `$20.25` | `$150` |
+| Grid 2 | `$172` | 7 | 1.86 | `$24.59` | `$25` |
+| **S3 - Copy** | **`$1,152`** | 53 | **1.85** | `$21.73` | `$150` |
+| Scaling | `$199` | 7 | 1.50 | `$28.40` | CBO |
+| Ad Set 20 | `$320` | 12 | 1.41 | `$26.64` | PAUSED |
+
+**S3 - Copy is the highest-VOLUME ad set, not the highest-PERFORMING one**, and
+S3 actually beat it last week (2.02 vs 1.85). Both decayed from their 2.12-2.18
+lifetime figures.
+
+At 1.85 against a ~`$22-24` breakeven CPA there is **almost no headroom** - a 30%
+drop on the increment (the mildest of the six measured drops) puts the new money
+underwater immediately.
+
+### Recommended design changes
+
+**1. `$250`, not `$300`, and take S3 to `$50` - net spend unchanged.** The pair is
+`$300`/day today at ~1.94 combined. `$250` + `$50` tests "can one ad set do what
+two do?" at **zero added exposure**; George's version takes the pair to `$450`,
+adding `$150`/day of exposure to a 1.85 ad set.
+
+**2. The two cannibalize each other.** `3.2` and `3.3` chase the same broad
+audience and only one ad serves per auction. **Proof inside S3 - Copy itself: its
+duplicate `3.3` ad has `$205` lifetime at 2.84 ROAS - better than either main ad -
+because the original starved it.** Part of a `$300` budget would reach people S3
+already reaches, which is cannibalization, not incremental volume, and it makes
+the result unreadable.
+
+**3. Three days minimum before judging.** S3 - Copy ran 0.88 -> 1.43 -> 4.08 ->
+1.41 on four consecutive days with no changes. **A one-day read is worthless in
+both directions** - 0.9 on day one would kill a working test; 4.0 would invite
+scaling into a cliff. This is the largest risk to the experiment: misreading, not
+the money.
+
+### Pre-registered bar (AOV on these orders is ~`$40`)
+
+| Incremental CPA over 3 days | Verdict |
+| --- | --- |
+| **Under `$22`** | absorbs the money - go further |
+| `$22-28` | held the line, no gain - revert |
+| **Over `$28`** | ceiling found - revert, and the location is now known |
+
+**Baseline to measure against: `$150` budget, ~`$157` actual daily spend,
+7-day 1.85 ROAS / `$21.73` CPA, 53 purchases on `$1,152`.**
+
+### The other candidate - a different question
+
+For **volume absorption**, S3 - Copy is the only valid pick; everything else is a
+`$20-25` ad set and a 12x jump is meaningless.
+
+But for **"where should the next `$100` go"**: **BF MC1 (3.16, `$12.77` CPA) and
+BF MC2 (3.03, `$13.68`) are both switched OFF.** They are the two cheapest
+acquisition engines of the last week - roughly **40% cheaper per purchase than
+S3 - Copy** - sitting at `$0`. MC1 proved itself at `$20` on Nov 30 (3.82 on
+`$18.24`) immediately before being paused.
+
+**Recommendation: restore both at `$20`, step to `$30` if they hold.** `$40-60`/day
+into 3.0+ ROAS rather than 1.85. It does not answer the ceiling question, but it
+is the better money and the two actions are independent.
