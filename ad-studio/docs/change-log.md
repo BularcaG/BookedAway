@@ -2014,3 +2014,53 @@ S3 - Copy** - sitting at `$0`. MC1 proved itself at `$20` on Nov 30 (3.82 on
 **Recommendation: restore both at `$20`, step to `$30` if they hold.** `$40-60`/day
 into 3.0+ ROAS rather than 1.85. It does not answer the ceiling question, but it
 is the better money and the two actions are independent.
+
+### CORRECTION - BF MC1 / BF MC2 recommendation withdrawn
+
+The recommendation to restore BF MC1 and BF MC2 was **wrong**. George: *"those
+were black friday specific campaign and black friday is gone."* Correct - they
+run offer-expired creative, so their 7-day ROAS is an average over a window in
+which the promotion was live. Scaling them into December would buy a promotion
+that no longer exists.
+
+The whole BF cohort is decaying together, which confirms it:
+
+| | Peak | After |
+| --- | --- | --- |
+| BF MC2 | **6.96** (Nov 29) | **0** on `$6.12` (Nov 30) |
+| BF Mix | 2.31 (Nov 30) | bad CPC/CTR Dec 1 - George turned it off |
+| BF Grids | - | dead four days |
+| BF Frame | - | dead, campaign paused |
+| BF MC1 | 3.82 (Nov 30) | last good day was still inside Cyber Monday |
+
+> **RULE: never rank an offer-specific ad set on a window that contains the
+> offer.** Its ROAS measures the promotion, not the creative. Check an ad set's
+> naming and offer framing before treating a high ROAS as evergreen.
+
+**The one salvageable finding:** `BF-01-v2` and `BF-14-v2` posted **5.65% and
+6.04% CTR at `$0.48-0.53` CPC** - the highest CTR of any ads in the account
+(average 2.43%). Whether that came from the Black Friday offer or from the
+design itself is untested. **Worth rebuilding those two designs without the
+Black Friday framing** to find out; if the CTR holds, the format transfers.
+
+### Revised answer: where the next `$100` goes
+
+Excluding the BF cohort, the evergreen performers:
+
+| Ad set | 7-day ROAS | CPA | Budget | Capping? |
+| --- | --- | --- | --- | --- |
+| **`$20` cost cap** | **3.42** | **`$14.56`** | CBO, cut to `$100` today | was, at `$75` |
+| **Just Released** | **2.96** | `$18.16` | **`$25`** | **yes - `$22.65`, `$26.50`, `$26.05`** |
+| Retargeting | 2.42 | `$21.37` | `$25` | no |
+| Catalog | 2.07 | `$19.24` | CBO `$50` | yes |
+
+**Recommendation: Just Released `$25` -> `$32`.** Evergreen by construction (it
+advertises whatever is new), has beaten its cap three days running, and is the
+best non-BF non-CBO ad set in the account. Small increment, consistent with every
+raise that has worked.
+
+**Leave the cost cap at `$100`** - it was just walked back from the `$150` that
+broke it; let `$100` prove itself for a few days first.
+
+**Plan for Dec 1: the S3 - Copy ceiling test at `$250` with S3 at `$50`, plus
+Just Released to `$32`. Nothing else earns new money.**
