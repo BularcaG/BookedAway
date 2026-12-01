@@ -1810,3 +1810,110 @@ BF MC2 `$20` -> `$26` (6.96 on `$26.65`).
 
 **Hold:** BF MC1 at `$40` - its 2.56 came on `$56.53` inflated by the `$75`
 morning, so it is untested at a clean `$40`.
+
+## Nov 30 (Cyber Monday) and the six-for-six doubling finding
+
+**`$768.54` spend · 42 orders · `$1,823.62` · real ROAS 2.37 · CPA `$18.30`.**
+Meta: 28 purchases / `$1,080.86` (1.41), capturing **67%**.
+
+| | Spend | Orders | Revenue | Real ROAS | CPA |
+| --- | --- | --- | --- | --- | --- |
+| Nov 27 (Fri) | `$629` | 50 | `$2,194` | 3.49 | `$12.57` |
+| Nov 28 (Sat) | `$760` | 39 | `$1,750` | 2.30 | `$19.49` |
+| Nov 29 (Sun) | `$784` | 53 | `$2,151` | 2.75 | `$14.78` |
+| **Nov 30 (Mon)** | **`$769`** | 42 | `$1,824` | 2.37 | `$18.30` |
+
+**George's Cyber Monday call was right.** At 9:48am the day read 4 orders /
+`$133.45` / 1.04 ROAS and the projection was `$600-830`. It finished at 42
+orders / `$1,823.62`. The 2pm checkpoint (15 orders) was the correct instrument;
+the morning projection was not.
+
+### The four Nov 30 changes, measured
+
+All made 11:59am-12:17pm, so roughly half the day ran under the new settings.
+
+| Change | Before | After | Verdict |
+| --- | --- | --- | --- |
+| **Cost cap `$75`->`$150`** | `$66.10` -> 6 purch, **4.34** | `$122.53` -> 3 purch, **0.88** | **FAILED** |
+| **Scaling `$50`->`$100`** | `$52.30` -> 3 purch, **2.26** | `$102.14` -> 2 purch, **0.71** | **FAILED** |
+| **Catalog `$25`->`$50`** | `$33.63` -> 3 purch, **3.79** | `$43.32` -> 1 purch, **0.80** | **FAILED** |
+| **BF MC1 `$40`->`$20`** | `$56.53` -> 4 purch, **2.56** | `$18.24` -> 2 purch, **3.82** | **WORKED** |
+
+**The three doublings added ~`$116` of spend and bought 6 FEWER purchases** -
+that accounts for the entire Sunday-to-Monday decline (2.75 -> 2.37). The single
+cut improved its ad set 49%.
+
+Cost cap by rung makes it unmistakable:
+
+| Rung | Nov 29 | Nov 30 |
+| --- | --- | --- |
+| `$20` | `$34.13` -> 4 purch, **6.43** | `$62.05` -> 2 purch, **1.18** |
+| `$18` | `$25.98` -> 1 purch, 1.42 | `$55.00` -> 1 purch, **0.63** |
+
+### SIX FOR SIX: every doubling on this account has failed
+
+| Date | Change | Result |
+| --- | --- | --- |
+| Nov 24 | S3 `$120`->`$200` | 3.30 -> 1.59 |
+| Nov 24 | Ad Set 20 `$35`->`$100` | 3 purchases -> 0 |
+| Nov 28 | MC1 `$50`->`$75` | BF-01-v2 6.62 -> 1.31 |
+| Nov 30 | Cost cap `$75`->`$150` | 4.34 -> 0.88 |
+| Nov 30 | Catalog `$25`->`$50` | 3.79 -> 0.80 |
+| Nov 30 | Scaling `$50`->`$100` | 2.26 -> 0.71 |
+
+Against which: every **`$15` step** worked (BF MC2 `$15`->`$30`, MC1
+`$25`->`$40`, both ~`$6.50` incremental CPA), and **every cut improved the thing
+it cut** (MC1 `$40`->`$20` -> 3.82; S3 - Copy held at `$150` -> 4.08).
+
+> **THE SPEND CEILING.** Each ad set has a daily spend level at which its
+> audience runs out. Observed brackets: **cost cap between `$66` and `$123`**,
+> **BF-01-v2 between `$31` and `$70`**, **catalog around `$34`**. A doubling
+> jumps straight past the ceiling and cannot tell you where it was. **Raise only
+> in steps small enough to walk back, and measure the increment, not the day.**
+
+### S3 vs S3 - Copy: the noise rule confirmed
+
+Four-day windows (Nov 27-30):
+
+| | Spend | Purch | ROAS | CPA |
+| --- | --- | --- | --- | --- |
+| **S3** | `$585.38` | 29 | **1.95** | `$20.19` |
+| **S3 - Copy** | `$629.65` | 31 | **1.94** | `$20.31` |
+
+**Statistically identical**, while their daily figures ranged 0.88 to 4.08.
+Treat them as one unit. Together they are **40% of account spend returning
+1.94** - above breakeven, and the weakest major block.
+
+### Fourth strike: Grid 2
+
+Recommended for a cut after two zero days (Nov 28 `$21.94`/0, Nov 29
+`$26.64`/0). On Nov 30 it did **3.62 ROAS on `$24.84`** off a single `$89.97`
+basket. George kept it.
+
+Running tally of cut recommendations George declined and was right about:
+**`Bid Cap 11/19`, ad `1` (Ad Set 20), S3 - Copy, Grid 2.**
+
+### Dec 1 open - healthy
+
+`$244.56` by 10:48am · **15 orders · `$550.58` · real ROAS 2.25 · CPA `$16.30`.**
+Far better than Nov 30's same-hour 4 orders / 1.04. Catalog recovered (3.42),
+Scaling fine (2.31), **cost cap bad for a second day (`$53.25`, 1 purchase,
+0.54).**
+
+### Decisions Dec 1 (~`$200`/day freed)
+
+| | From | To | Why |
+| --- | --- | --- | --- |
+| **Cost cap campaign** | `$150` | **`$75`** | two days at `$150`: `$175.78` -> `$137.09` |
+| **Scaling** | `$100` | **`$50`** | 0.71 at `$100` vs 2.26-2.31 at `$50` |
+| **Catalog** | `$50` | **`$35`** | 3.79 at `$34` spend; 1.59 across both `$50` days |
+| **S3** | `$150` | **`$120`** | -20%, under reset threshold |
+| **S3 - Copy** | `$150` | **`$120`** | same; the pair is 40% of spend at 1.94 |
+| **Ad Set 26** | `$12.50` | **pause** | three closed days, `$38.95`, zero purchases, zero ATC |
+
+**Restore BF MC1 at `$20`.** It was paused immediately after the `$20` cut
+proved itself at 3.82 - the cut was the fix, so the ad set should not have gone
+with it.
+
+**Hold:** Grid 2 `$25` (3.62) · Just Released `$25` (2.61) · BF Mix `$25` (2.31)
+· Retargeting `$25` (1.28, marginal) · Ad Set 27 `$12.50` (mixed: 0, 2.22, 0).
