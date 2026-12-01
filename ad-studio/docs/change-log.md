@@ -2064,3 +2064,106 @@ broke it; let `$100` prove itself for a few days first.
 
 **Plan for Dec 1: the S3 - Copy ceiling test at `$250` with S3 at `$50`, plus
 Just Released to `$32`. Nothing else earns new money.**
+
+## Dec 1 - the attribution gap diagnosed
+
+George: *"facebook is not attribuiting purchases. Yesterday I had 42 purchases and
+facebook only shows 28."*
+
+### The tracking setup is already near-optimal
+
+Pixel/dataset `506614892042719` ("Booked Away's pixel"), Purchase event:
+
+| Metric | Value |
+| --- | --- |
+| **Event Match Quality** | **8.9 / 10** |
+| CAPI event coverage | **100%** |
+| Upload frequency | hourly |
+| Email coverage | 98.7% |
+| external_id / zip / city / state / country | 100% |
+| First-party cookies | enabled |
+| **CAPI uplift (ACR)** | **+47.1% vs pixel alone** |
+
+**There is no meaningful technical win left on the pixel side.** Conversions API
+is running server-side at full coverage and already recovers nearly half again
+what the browser pixel catches. Do not spend time hunting a setup fix.
+
+### ROOT CAUSE: `fbc` coverage is 66.2%
+
+`fbc` is the click ID Meta writes when someone clicks an ad - the strongest
+attribution link, tying a purchase to a specific ad click.
+
+> **`fbc` coverage on Purchase = 66.2%. Meta captured 28 of 42 orders = 66.7%.**
+> **The missing attribution IS the missing click ID.**
+
+Why a third arrive without it: the buyer clicked, then returned later by typed
+URL / email / search and the `fbclid` was gone; in-app browsers strip URL
+parameters; `_fbc` expires at 90 days; some bought after only seeing the ad.
+
+**None of this is fixable.** Meta will structurally show ~two-thirds of orders.
+
+### THE FIX: ad-level UTMs
+
+George already passes **`utm_campaign={{campaign.id}}`**, which is why Shopify
+can attribute to campaigns. The addition:
+
+```
+utm_content={{ad.id}}&utm_term={{adset.id}}
+```
+
+Recorded **server-side at order creation**, so it survives cookie loss entirely.
+This is what makes "was it cost caps or S3 - Copy?" answerable in Shopify at ad
+set and ad level. **Campaign-level-only UTMs are exactly why S3 and S3 - Copy
+cannot be separated today - they share the Testing Campaign.**
+
+### Independent Shopify read, last 7 days (no Meta pixel involved)
+
+| Campaign | Sessions | **Conv. rate** | Checkouts |
+| --- | --- | --- | --- |
+| Klaviyo (email) | 72 | **9.72%** | 7 |
+| (direct / no UTM) | 1,198 | **8.43%** | 101 |
+| **COST CAP BF 11/27** | 189 | **4.76%** | 9 |
+| Discovery (Just Released) | 63 | **4.76%** | 3 |
+| Scaling Campaign | 136 | 4.41% | 6 |
+| Retargeting | 116 | 4.31% | 5 |
+| Testing Campaign (S3 + S3 - Copy) | 3,100 | 3.74% | 116 |
+| **Cozy Mystery Catalog** | 199 | **1.01%** | 2 |
+| **Bid Cap 11/19** | 230 | **0.87%** | 2 |
+
+**George's suspicion about the cost caps is CONFIRMED by data Meta never
+touched** - 4.76% conversion vs the Testing Campaign's 3.74%, 27% better.
+
+**Two surprises cutting the other way:** Cozy Mystery Catalog (1.01%) and
+Bid Cap 11/19 (0.87%) are the worst on the list, despite Meta crediting them
+2.07 and 2.05 ROAS. Expected bias - **catalog and retargeting audiences are
+returning visitors who keep their cookies, so Meta OVER-credits them relative to
+cold prospecting.** Treat those two ROAS figures with suspicion.
+
+### The dark-chocolate method: right idea, undercounts ~9x
+
+Murder Capital T-Shirt by colour, last 2 days:
+
+| Colour | Units |
+| --- | --- |
+| **Navy** | **56** |
+| Charcoal | 7 |
+| **Dark Chocolate** | **6** |
+| Black | 5 |
+
+Murder Capital is **74 of 91 units - 81% of current revenue.** But Navy outsells
+Dark Chocolate **9:1 on the same design**: buyers see the dark-chocolate ad and
+pick navy on the product page. **So counting dark-chocolate orders undercounts
+that ad roughly 9x.** And `Grid 2 - Murder Capital` runs the same design, so
+even design-level counting cannot separate the two ad sets.
+
+> **WORKING RULE until ad-level UTMs are added: use Meta for RANKING, Shopify for
+> LEVEL.** Meta's relative ordering of cold ad sets is still useful; its absolute
+> ROAS is ~two-thirds of reality, and it flatters catalog and retargeting.
+
+### Also flagged (optimization, not attribution)
+
+`PageView` and `ViewContent` carry two CAPI diagnostics: the server sends IPv4
+while the pixel sends IPv6, and **70-73% of server events send client IPs that
+do not match the pixel's**, which Meta warns hurts attribution and optimization.
+Not flagged on Purchase, so it affects optimization signal rather than the
+purchase gap - worth fixing but second priority behind the UTMs.
