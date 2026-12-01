@@ -2167,3 +2167,90 @@ while the pixel sends IPv6, and **70-73% of server events send client IPs that
 do not match the pixel's**, which Meta warns hurts attribution and optimization.
 Not flagged on Purchase, so it affects optimization signal rather than the
 purchase gap - worth fixing but second priority behind the UTMs.
+
+## Dec 1 - THE BIG SCALE TEST: S3 - Copy to `$300`, S3 to `$200`
+
+George raised **S3 - Copy `$150` -> `$300`** and **S3 `$150` -> `$200`**. The pair
+goes from `$300`/day to **`$500`/day (+`$200`, +67%)**. He asked for close
+tracking: *"This is a meaningful bump and i want to make sure we track it."*
+
+This differs from the recommended design (`$250`/`$50`, net-zero). Logged as
+executed, not as advised.
+
+### BASELINE - the numbers this test is measured against
+
+Four closed days at `$150`/`$150` (Nov 27-30):
+
+| | Spend | Purch | Revenue | ROAS | CPA |
+| --- | --- | --- | --- | --- | --- |
+| S3 - Copy | `$629.65` | 31 | `$1,218.84` | **1.94** | `$20.31` |
+| S3 | `$585.38` | 29 | `$1,142.84` | **1.95** | `$20.19` |
+| **PAIR** | **`$1,215.03`** | **60** | **`$2,361.68`** | **1.94** | **`$20.25`** |
+
+**Per day: `$303.76` spend · 15.0 purchases · `$590.42` revenue.**
+
+Daily detail (note the volatility - this is why 3 days is the minimum):
+
+| Date | S3 - Copy | S3 |
+| --- | --- | --- |
+| Nov 27 | `$162.60`, 4 purch, **0.88** | `$155.09`, 10 purch, **2.88** |
+| Nov 28 | `$153.25`, 6 purch, 1.43 | `$151.26`, 6 purch, 1.63 |
+| Nov 29 | `$155.25`, **15 purch, 4.08** | `$132.31`, 5 purch, **1.32** |
+| Nov 30 | `$158.55`, 6 purch, 1.41 | `$146.72`, 8 purch, 1.87 |
+
+### MEASURE THE PAIR, NOT EACH AD SET
+
+They are statistically one unit (1.94 vs 1.95 on four days) chasing the same
+audience with auction dedupe between them. **Splitting credit between them is
+meaningless.** Every figure below is for the pair combined.
+
+### PRE-REGISTERED BAR
+
+AOV on these orders is ~`$40`; margin per order ~`$20`.
+
+**The number to check: purchases per day from the pair.**
+
+| Pair purchases/day at ~`$500` spend | Verdict |
+| --- | --- |
+| **24+** | holds 1.94 - the money is working, keep and go further |
+| 22-23 | breakeven only - revert to `$150`/`$150` |
+| **Under 22** | losing on the increment - revert |
+
+Equivalently, on the increment itself (`+$196`/day of spend):
+
+| Incremental CPA over 3 days | Verdict |
+| --- | --- |
+| **Under `$22`** | working |
+| `$22-28` | neutral - revert |
+| **Over `$28`** | ceiling found - revert, location now known |
+
+**Three closed days minimum.** S3 - Copy alone ran 0.88 -> 4.08 on consecutive
+days; a one-day read is worthless in either direction.
+
+### THE FIRST SIGNAL IS CHEAPER THAN ROAS: do they even spend it?
+
+At `$150` both consistently spent `$150-163` (105% of budget). **If S3 - Copy
+cannot reach `$300`, the test answers itself for free.** Day-1 pacing is the
+first thing to read - before any ROAS judgment.
+
+### TWO THINGS THIS DESIGN CHANGES
+
+**1. It no longer measures S3 - Copy's ceiling.** Raising both means S3 at `$200`
+competes harder for the same audience while S3 - Copy tries to reach `$300`. The
+question being answered is now **"can the pair absorb `$500`?"** - still useful,
+but not the S3 - Copy ceiling question.
+
+**2. Account exposure.** Nominal committed budget is now roughly **`$850-1,025`**
+(pair `$500` + cost cap `$100` + Scaling `$100` + Catalog `$50` + Grid 2 `$25` +
+Retargeting `$25` + Just Released `$25` + Ad Sets 26/27 `$25` + mostly-dead bid
+caps ~`$175`). Realistic actual spend ~`$700-800`.
+
+**Context from the week: every spend level above ~`$760` has produced declining
+returns.** Nov 27 `$629` -> **3.49**; Nov 28 `$760` -> 2.30; Nov 30 `$769` ->
+2.37. The risk here is the account total, not the pair in isolation.
+
+**Supporting evidence that the 1.94 is real:** the Testing Campaign (which holds
+both ad sets) has the smallest Meta-vs-Shopify attribution gap of any big
+spender - **82%** of its Meta orders also show in last-click UTM data, against
+20% for the catalog and 33% for Bid Cap 11/19. So this is not an
+under-reporting artifact; 1.94 is close to the true figure.
