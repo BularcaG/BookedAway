@@ -2757,3 +2757,86 @@ A **`$174`/day swing - about `$5,200`/month.**
 | Shipping charge +`$2` | ~`$1,330` |
 | Free-shipping threshold `$70`->`$55` | ~`$800-900` |
 | Printify resale certificate | ~`$366` |
+
+## FULL-YEAR P&L ANALYSIS - the 48% rule confirmed, and a day-of-week reversal
+
+George supplied his complete daily P&L (365 columns, 176 trading days). **The
+sheet's year label reads 2025 while Shopify/Meta report 2026; values match
+exactly day-for-day, so it is a header label only.**
+
+### Mature period (Aug 2 - Dec 1, 121 days with ad spend)
+
+**Revenue `$72,839` · ads `$31,459` (43.2% of revenue) · profit `$2,416` ·
+margin 3.32%.** 64 profitable days (+`$6,270`), 57 losing days (-`$3,855`).
+
+Whole history (175 days): `$77,269` revenue, `$33,203` ads, **`$2,179` profit,
+2.82% margin, `$0.066` of profit per `$1` of ads.**
+
+### THE 48% RULE - CONFIRMED ACROSS 121 DAYS
+
+| Ads as % of revenue | Days | Avg profit/day | Margin | **Total profit** |
+| --- | --- | --- | --- | --- |
+| **under 35%** | 34 | **+`$137.30`** | **17.82%** | **+`$4,668`** |
+| 35-40% | 13 | +`$50.64` | 7.38% | +`$658` |
+| 40-45% | 18 | +`$43.53` | 5.70% | +`$784` |
+| **45-50%** | 7 | **+`$7.90`** | **1.35%** | +`$55` |
+| 50-55% | 16 | -`$34.94` | -5.92% | -`$559` |
+| **55%+** | **33** | **-`$96.69`** | **-30.56%** | **-`$3,191`** |
+
+**Perfectly monotonic. Breakeven sits in the 45-50% band at +`$7.90`/day** -
+exactly where the 15-day sample put it. A rule derived from two weeks holds over
+four months.
+
+> **34 days under 35% earned `$4,668`. 33 days over 55% lost `$3,191`.**
+> **Those 33 days destroyed two-thirds of what the good days made.** Full-year
+> profit is `$2,416`; without the 55%+ days it would be `$5,607`.
+
+### AUGUST vs NOVEMBER - the decisive comparison
+
+| Month | Revenue | Ads | **Ads/rev** | Printify | **Profit** | Margin |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Aug** | `$14,546` | `$5,021` | **34.5%** | 41.4% | **+`$1,794`** | **+12.34%** |
+| Sep | `$18,452` | `$7,803` | 42.3% | 42.1% | +`$579` | +3.14% |
+| **Oct** | `$9,920` | `$5,663` | **57.1%** | 42.4% | **-`$1,355`** | -13.66% |
+| **Nov** | `$27,972` | `$11,988` | 42.9% | 42.5% | +`$1,425` | +5.09% |
+
+> **November did 92% MORE revenue than August and made 21% LESS money.**
+
+**Printify holds at 41.4 / 42.1 / 42.4 / 42.5% every month.** Discounts, fees and
+overhead barely move either. **Exactly one variable decides profitability: ads as
+a share of revenue.**
+
+That also derives the 48% line arithmetically:
+100% - 42.5% Printify - 4.5% discounts - 3.7% fees - 2% overhead = **47.3%
+available for ads.**
+
+### DAY OF WEEK - REVERSES THE EARLIER (ROAS-BASED) RANKING
+
+| Day | Profit/day | Margin | **Ads/rev** | Revenue |
+| --- | --- | --- | --- | --- |
+| **Sunday** | **+`$63.51`** | 9.88% | **38.1%** | `$643` |
+| Friday | +`$35.67` | 5.56% | 41.0% | `$642` |
+| Thursday | +`$21.36` | 3.52% | 42.1% | `$608` |
+| Wednesday | +`$7.22` | 1.31% | 45.0% | `$551` |
+| Saturday | +`$5.46` | 0.86% | 45.4% | `$635` |
+| Tuesday | +`$2.94` | 0.54% | 46.4% | `$545` |
+| **Monday** | **+`$1.93`** | 0.33% | **45.6%** | `$584` |
+
+**The earlier entry ranked Monday best and Sunday fifth, on ROAS. On PROFIT,
+Monday is WORST and Sunday is BEST.** The profit ranking is almost exactly the
+ads/rev ranking inverted: Sunday profits because only 38.1% of its revenue goes
+to ads; Monday loses because 45.6% does.
+
+> **WITHDRAWN: the "Monday +15% / Sunday -20%" recommendation was precisely
+> backwards.** ROAS ignores the cost structure; profit does not. **Rank days by
+> profit, never by ROAS.**
+
+### THE OPERATIONAL RULE (supersedes all earlier spend guidance)
+
+> **Set ad spend at 35-40% of trailing 3-day revenue.**
+
+At ~`$1,900`/day revenue that is **`$665-760`/day**; at `$1,200`/day it is
+**`$420-480`/day**. It self-adjusts with demand, which a dollar ceiling cannot.
+
+**Prize: moving 43% -> 35% is a 5% vs 18% margin - on `$28k`/month, roughly
+`$1,400` vs `$5,000`.**
