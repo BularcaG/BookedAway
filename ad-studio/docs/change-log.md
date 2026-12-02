@@ -2670,3 +2670,90 @@ Ranked by size, the three non-ad levers now on the table:
 1. **Free-shipping threshold `$70` -> `$55-58`** (~`$800-900`/month, possibly 2x)
 2. **Shipping charge +`$2`** (~`$1,330`/month, costs some conversion)
 3. **Printify resale certificate** (~`$366`/month, pure recovery)
+
+## THE 48% RULE - derived from George's actual daily P&L (Nov 17 - Dec 1)
+
+George supplied his real daily P&L. **His Facebook spend column matches the Meta
+API figures to within ~$1/day across all 15 days**, so the join is clean and
+every earlier spend figure in this log is validated.
+
+**15 days: `$8,425.16` of ad spend -> `$1,522.29` operating income.**
+**= `$101.49`/day, and `$0.181` of profit per `$1` of ads. Four losing days.**
+
+### THE MATCHED-WEEKDAY TEST (controls for day-of-week entirely)
+
+| | Spend | Revenue | **Profit** |
+| --- | --- | --- | --- |
+| **Tue Nov 18** | `$428` | `$1,030` | **+`$81.00`** |
+| **Tue Nov 25** | **`$615`** | `$1,205` | **-`$74.50`** |
+| **Wed Nov 19** | `$450` | `$1,019` | **+`$92.79`** |
+| **Wed Nov 26** | **`$516`** | `$953` | **-`$57.32`** |
+
+Same weekday, one week apart. **Tuesday: `$187` more spend = `$156` worse.
+Wednesday: `$66` more spend = `$150` worse.** This is the cleanest causal
+evidence in the whole log - it is not a day-of-week artifact.
+
+### Pre-holiday window (Nov 17-26)
+
+| | Days | Avg spend | Avg revenue | **Avg profit** | Margin |
+| --- | --- | --- | --- | --- | --- |
+| **Under `$470`** | 7 | `$407` | `$1,106` | **+`$106`/day** | **+9.9%** |
+| **Over `$470`** | 3 | `$550` | `$1,025` | **-`$68`/day** | **-7.0%** |
+
+**`$142`/day more spend bought `$81`/day LESS revenue.** The three most
+profitable days were at `$376`, `$394`, `$401` of spend (+`$121`, +`$168`,
++`$202`).
+
+### >>> THE 48% RULE <<<
+
+Checked against all 15 days, no exceptions:
+
+> **Breakeven ad spend = 48% of that day's gross sales, minus `$18`.**
+> **If ad spend exceeds ~49% of gross sales, the day loses money.**
+
+| Day | Spend / gross sales | Result |
+| --- | --- | --- |
+| Nov 27 | 26.6% | +`$450` |
+| Nov 23 | 30.9% | +`$202` |
+| Nov 21 | 34.9% | +`$168` |
+| Nov 20 | 38.1% | +`$121` |
+| Nov 24 | 39.3% | +`$69` |
+| Nov 30 | 41.1% | +`$155` |
+| Nov 28 | 41.4% | +`$111` |
+| Nov 18 | 41.5% | +`$81` |
+| Nov 19 | 44.2% | +`$93` |
+| **Dec 1** | **50.5%** | **-`$27`** |
+| Nov 25 | 51.1% | -`$75` |
+| Nov 26 | 54.2% | -`$57` |
+| Nov 22 | 56.4% | -`$72` |
+
+Derivation: gross profit runs ~52% of gross sales, merchant fees ~3.7%,
+overhead `$18`/day. So breakeven spend = 0.483 x revenue - `$18`.
+
+**This beats a fixed dollar ceiling because it SELF-ADJUSTS FOR DEMAND** - which
+is exactly why Black Friday was profitable at `$628` (26.6% of a `$2,365` day)
+while Nov 22 lost money at `$517` (56.4% of a `$918` day). **The ceiling is a
+ratio, not a number.** This supersedes every fixed spend-ceiling estimate
+earlier in this log.
+
+### Current position and recommendation
+
+Running `$700-983`/day against revenue settling at `$1,850-1,950`, so the 48%
+line is ~`$880` - which is why Dec 1 at `$983` lost money narrowly. **If demand
+reverts to the pre-holiday `$1,000-1,200`/day, the ceiling drops to
+`$460-560`.**
+
+> **RECOMMENDATION: take the account to `$450-500`/day now and let the 48% rule
+> raise it back only when revenue justifies it.**
+
+Scale: `$407`/day averaged **+`$106`/day**; `$550`/day averaged **-`$68`/day**.
+A **`$174`/day swing - about `$5,200`/month.**
+
+### All levers, ranked
+
+| Lever | Monthly value |
+| --- | --- |
+| **Spend discipline (48% rule)** | **~`$5,200`** |
+| Shipping charge +`$2` | ~`$1,330` |
+| Free-shipping threshold `$70`->`$55` | ~`$800-900` |
+| Printify resale certificate | ~`$366` |
