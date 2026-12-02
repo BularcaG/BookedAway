@@ -2254,3 +2254,68 @@ both ad sets) has the smallest Meta-vs-Shopify attribution gap of any big
 spender - **82%** of its Meta orders also show in last-click UTM data, against
 20% for the catalog and 33% for Bid Cap 11/19. So this is not an
 under-reporting artifact; 1.94 is close to the true figure.
+
+### Dec 1, 9pm - scale test DAY 1 (partial day; budgets changed 11:40am)
+
+| | Budget | Spent | Left | Purch | Revenue | ROAS |
+| --- | --- | --- | --- | --- | --- | --- |
+| **S3 - Copy** | `$300` | **`$272.14`** | `$27.86` (91%) | 11 | `$417.10` | 1.53 |
+| **S3** | `$200` | **`$214.89`** | **`$0` (107%)** | 8 | `$282.88` | 1.32 |
+| **PAIR** | **`$500`** | **`$487.03`** | - | **19** | **`$699.98`** | **1.44** |
+
+**PACING: PASSED.** S3 at 107% of `$200`, S3 - Copy at 91% of `$300` with three
+hours left. **Delivery is not the constraint - the pair can absorb `$500`.** That
+question is settled and it did not cost anything to answer.
+
+**EFFICIENCY: failing so far.** Against the baseline (`$303.76` -> 15.0
+purchases/day):
+
+- Incremental spend **+`$183.27`** -> incremental purchases **+4**
+- **Incremental CPA `$45.82`** against a `$28` revert line
+
+To reach the pass bar the pair needs **24 purchases**; at 9pm it has 19 with ~3
+hours left. 21 purchases would be a `$32.67` incremental CPA (still over), 24
+would be `$21.78` (pass).
+
+**NO ACTION TAKEN.** The pre-registered rule is three CLOSED days, and today is a
+partial day at the new budgets. S3 - Copy alone has run 0.88 -> 4.08 on
+consecutive days; four previous early calls in this log were wrong. Dec 2 is day
+1 proper.
+
+### Dec 1 account total - the bigger concern
+
+**~`$857` spent by 9pm, projecting `$880-900`** against the ~`$850` committed.
+Shopify: **47 orders, `$1,888.18`** - a good day in absolute terms, better than
+Nov 30's 42 orders.
+
+**Real ROAS `$1,888.18` / `$857.45` = 2.20 · CPA `$18.24`.**
+
+| Date | Spend | Real ROAS |
+| --- | --- | --- |
+| Nov 27 | `$629` | **3.49** |
+| Nov 29 | `$784` | 2.75 |
+| Nov 30 | `$769` | 2.37 |
+| **Dec 1** | **~`$880`** | **2.20** |
+
+**Monotonic decline across the top of the range, and Dec 1 is the lowest ROAS of
+the holiday week on the highest spend ever.** Still above the 2.06 90-day
+average, so the day is profitable - but this is the pattern the spend-ceiling
+finding predicted.
+
+### Dec 1 standouts
+
+| Ad set | Spent | Purch | ROAS | Capped? |
+| --- | --- | --- | --- | --- |
+| **Scaling Campaign** | `$92.61` | 6 | **2.82** | **yes (`$0` of `$100`)**, 20 ATC |
+| Retargeting | `$22.80` | 1 | **2.84** | nearly (`$2.20` left) |
+| $18 cost cap rung | `$41.65` | 3 | **2.42** | CBO |
+| $20 cost cap rung | `$82.46` | 4 | 1.91 | CBO |
+| Catalog | `$52.57` | 3 | 1.88 | CBO |
+
+**Scaling Campaign is the one thing both capped and performing** - 2.82 on
+`$92.61` with 20 add-to-carts, fully out of budget. The best candidate for new
+money, ahead of the S3 pair.
+
+**Zero purchases today:** Grid 2 (`$26.62`, capped) · **Just Released (`$22.52`,
+CPC `$1.61`, CTR 1.23%** - a bad day after 2.96 on seven days; watch, do not
+cut) · Ad Set 26 (`$8.35`) · Ad Set 27 (`$11.38`) · `$28` bid cap (`$6.55`).
