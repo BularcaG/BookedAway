@@ -2596,3 +2596,77 @@ profit without touching an ad.
 
 3XL sells at `$32.52` against `$11.04` cost = **`$21.48` margin**, vs L at
 `$29.02` against `$8.85` = `$20.17`. **3XL is his best-margin size.**
+
+### CORRECTION - breakeven is NOT a constant, and Dec 1 WAS a loss
+
+George's actual P&L for Dec 1: **operating income -`$27.05` (-1.44% margin)**.
+The entry above called it a `+$64` thin profit. **Wrong on two counts.**
+
+| | model | George's actual | diff |
+| --- | --- | --- | --- |
+| Revenue kept | `$1,875.67` | `$1,875.67` | - |
+| Printify | `$846.94` | **`$829.34`** | -`$17.60` |
+| Payment processing | `$71.91` | `$72.18` | +`$0.27` |
+| **Overhead** | **`$0.00`** | **`$18.00`** | **+`$18.00`** |
+| **Operating income** | -`$26.38` | **-`$27.05`** | |
+
+Corrected model now reconciles to within **`$0.67`**.
+
+**ERROR 1: `$18`/day overhead omitted** (`$540`/month) - never asked for it.
+
+**ERROR 2, the substantive one: a 30-day AVERAGE contribution per order was
+applied to a day whose AOV was below average.** Dec 1 AOV `$40.17` vs the
+30-day `$42.52` (-5.5%). **Printify cost is nearly fixed per order (`$17.65`
+calibrated from his actual), so AOV moves contribution almost 1:1.**
+
+> **BREAKEVEN IS A FUNCTION OF THAT DAY'S AOV, NOT A FIXED NUMBER.**
+> **Rule of thumb: breakeven CPA = AOV - `$19.50`.**
+
+| AOV | BE CPA | **BE ROAS** |
+| --- | --- | --- |
+| `$36` | `$16.49` | **2.18** |
+| `$38` | `$18.43` | 2.06 |
+| **`$40`** | **`$20.36`** | **1.96** |
+| `$42` | `$22.30` | 1.88 |
+| `$44` | `$24.23` | 1.82 |
+| `$46` | `$26.17` | 1.76 |
+
+A `$6` AOV swing moves breakeven ROAS by **0.42** - a wider range than any
+ad-side lever discussed this week.
+
+### The week, recalculated with overhead and per-day AOV
+
+| Day | Spend | Ord | AOV | CPA | BE CPA | **Operating income** |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nov 26 | `$517` | 23 | `$39.94` | `$22.47` | `$19.92` | **-`$58.60`** |
+| Nov 27 | `$629` | 50 | `$43.88` | `$12.58` | `$24.16` | **+`$578.84`** |
+| Nov 28 | `$761` | 39 | `$44.88` | `$19.52` | `$25.02` | +`$214.40` |
+| Nov 29 | `$785` | 53 | `$40.59` | `$14.82` | `$20.99` | +`$327.39` |
+| Nov 30 | `$769` | 42 | `$43.42` | `$18.32` | `$23.64` | +`$223.73` |
+| **Dec 1** | `$984` | 47 | `$40.17` | `$20.93` | `$20.55` | **-`$17.83`** |
+| | | | | | | **+`$1,268`** |
+
+**Nov 26 was also a loss (-`$58.60`)** - previously logged as weak, never as
+negative.
+
+### STRATEGIC CONSEQUENCE: AOV is the strongest lever available
+
+Every `$1` of AOV = `$1` of contribution per order = **`$665`/month** at current
+volume. Moving `$40` -> `$44` widens breakeven CPA by ~`$4` and turns every
+marginal day this week profitable.
+
+**THE SPECIFIC MISALIGNMENT: the free-shipping threshold is `$70` and AOV is
+`$42`.** One shirt is `$29-32`; two shirts is `$58-64`. **The threshold sits
+just ABOVE where a two-shirt order lands, so it pulls nobody up.** It is set in
+the one place that cannot work.
+
+**Recommendation: test `$55-58`.** Each extra unit is worth ~**`$17.75`** of
+contribution (`~$29` revenue - `$8.85` production - `$2.40` incremental
+shipping). Converting 10% of orders from one shirt to two is ~`$1,170`/month
+gross, less forgone shipping revenue on orders now crossing free - call it
+**`$800-900` net**; at 20% it roughly doubles current profit.
+
+Ranked by size, the three non-ad levers now on the table:
+1. **Free-shipping threshold `$70` -> `$55-58`** (~`$800-900`/month, possibly 2x)
+2. **Shipping charge +`$2`** (~`$1,330`/month, costs some conversion)
+3. **Printify resale certificate** (~`$366`/month, pure recovery)
