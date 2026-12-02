@@ -2417,3 +2417,96 @@ bad day after three good - watch, do not cut.
 
 Post-change realistic spend lands near **`$786`** (allowing the 13% overspend),
 which is the Nov 29 level that returned 2.75.
+
+## DAY-OF-WEEK ANALYSIS - 4 months, Shopify + Meta (Aug 4 - Dec 1, 120 days)
+
+Method: Shopify revenue and orders joined to Meta daily spend. Because spend
+tripled over the period (~`$200`/day in August to ~`$400` in late November), the
+primary table indexes **each day against its own week's average**, which removes
+the time trend entirely. Black Friday week (Nov 26 - Dec 1) excluded as a
+6-day anomaly. 16 full weeks.
+
+### RANKING, best to worst (1.00 = that day equals its own week)
+
+| Rank | Day | **ROAS index** | median | Orders index | **Spend index** |
+| --- | --- | --- | --- | --- | --- |
+| **1** | **Monday** | **1.236** | **1.296** | 0.983 | **0.883** |
+| 2 | **Saturday** | **1.106** | 1.065 | 1.022 | 0.991 |
+| 3 | Thursday | 1.047 | 0.946 | 1.057 | 1.007 |
+| 4 | Friday | 0.978 | 0.948 | 1.024 | 1.016 |
+| 5 | **Sunday** | 0.942 | **0.854** | 1.183 | **1.255** |
+| 6 | Wednesday | 0.926 | 0.957 | 0.901 | 0.930 |
+| 7 | **Tuesday** | **0.888** | 0.938 | **0.830** | 0.911 |
+
+### Raw 4-month figures (ex-BF week)
+
+| Day | Real ROAS | CPA | Rev/day | Orders/day | Spend/day | AOV |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Monday** | **2.56** | **`$18.32`** | `$579` | 12.4 | `$227` | **`$46.82`** |
+| Saturday | 2.32 | `$19.78` | `$538` | 11.8 | `$232` | `$45.80` |
+| Thursday | 2.14 | `$20.10` | `$496` | 11.6 | `$232` | `$42.93` |
+| Tuesday | 2.09 | `$20.44` | `$470` | 11.0 | `$225` | `$42.70` |
+| Wednesday | 2.05 | `$20.57` | `$490` | 11.6 | `$240` | `$42.10` |
+| Friday | 2.04 | `$20.62` | `$475` | 11.3 | `$233` | `$41.99` |
+| **Sunday** | **1.92** | **`$22.90`** | `$528` | 12.0 | **`$275`** | `$44.01` |
+
+Account average across the 120 days: **2.15 real ROAS, `$20.38` CPA.**
+
+### THE TWO FINDINGS THAT MATTER
+
+**1. Monday is the best day AND the most underfunded.** ROAS index 1.236
+(median 1.296), `$18.32` CPA, and the **highest AOV of the week at `$46.82`** -
+~11% above Friday or Wednesday, so baskets are genuinely bigger. **Yet its spend
+index is 0.883: 12% LESS money than an average day.**
+
+**2. Sunday is the mirror image: over-funded, not bad.** Spend index **1.255**
+(25% above average, the highest of any day) for the **worst median ROAS of the
+week (0.854)**. Its ORDERS index is 1.183 - demand is real, it just does not
+scale to justify 25% more spend.
+
+Confirmed directly: **Sundays below median spend returned 2.42 ROAS; Sundays
+above median returned 1.77.**
+
+### George's Wednesday hunch: close, but Tuesday is worse
+
+Wednesday is **6th (0.926)** - bottom half, as he suspected, but **Tuesday is
+last (0.888)** with the week's lowest demand at a **0.830 orders index, 17%
+below the weekly order rate.**
+
+Tuesday / Wednesday / Sunday sit at 0.888 / 0.926 / 0.942 - **inside the noise
+band for n=16, so treat them as a tied bottom group.** Only Monday and Saturday
+separate clearly from the pack.
+
+### A correction to the spend-ceiling narrative
+
+Pooling all 120 ex-BF days by spend bucket:
+
+| Daily spend | ROAS | Days |
+| --- | --- | --- |
+| under `$150` | 1.96 | 15 |
+| `$150-250` | 2.20 | 52 |
+| `$250-350` | 2.12 | 37 |
+| `$350+` | 2.15 | 10 |
+
+**ROAS is flat from `$150` to `$450`/day.** The degradation documented during
+Black Friday week appeared only above ~`$760`/day - well above any of these
+buckets. So **the account handles `$150-450`/day with no efficiency penalty**;
+the ceiling is real but sits much higher than the normal operating range.
+
+### ACTIONS
+
+> **Monday morning: +15%. Sunday morning: -20%.** On a `$400` base that is
+> Monday ~`$460`, Sunday ~`$320`. Both inside the 20-25% band that does not
+> reset learning, both in the direction 16 weeks of data points.
+
+Day-of-week budgets are not settable on daily-budget ad sets without switching
+to lifetime budgets and dayparting - not worth the complication given George
+edits the account each morning anyway.
+
+> **STOP READING TUESDAY AND WEDNESDAY AS SIGNALS.** They are structurally
+> 8-11% below the week. Four of the five cut recommendations in this log that
+> George declined and was right about were made on weak days.
+
+**Dec 2 context:** today is a **Tuesday** - the statistically worst day, 17%
+below the normal order rate. George's read that it is "just a bad day" is
+correct, and it is not even random.
