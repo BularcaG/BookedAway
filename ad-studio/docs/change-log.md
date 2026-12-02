@@ -2510,3 +2510,89 @@ edits the account each morning anyway.
 **Dec 2 context:** today is a **Tuesday** - the statistically worst day, 17%
 below the normal order rate. George's read that it is "just a bad day" is
 correct, and it is not even random.
+
+## BREAKEVEN ECONOMICS - solved (Dec 2)
+
+Printify Premium pricing supplied by George, plus a **`$0.59` neck label on every
+shirt**. Verified against his billing screenshots: a single XL order showed
+`$8.85` production (= `$8.26` + `$0.59`) and a 2x 3XL order showed `$22.08`
+(= 2 x `$11.04`). Both match exactly.
+
+| Size | Premium price | + label | **Cost** |
+| --- | --- | --- | --- |
+| S/M/L/XL | `$8.26` | `$0.59` | **`$8.85`** |
+| 2XL | `$9.45` | `$0.59` | **`$10.04`** |
+| 3XL | `$10.45` | `$0.59` | **`$11.04`** |
+
+**Blended unit cost `$9.12`** at his size mix (80.8% / 15.2% / 4.0%).
+
+**Printify shipping decodes as: `$4.95` first item + `$2.40` each additional +
+`$0.40` flat surcharge.** At 1.308 units/order = **`$6.09`**.
+
+### THE ANSWER
+
+Per order, 30 days to Dec 2 (665 orders, 870 units, `$28,276.55`):
+
+| | |
+| --- | --- |
+| Revenue (ROAS numerator) | **`$42.52`** |
+| - sales tax remitted | -`$0.14` |
+| **= kept** | **`$42.38`** |
+| - Printify production (1.308 x `$9.12`) | -`$11.93` |
+| - Printify shipping | -`$6.09` |
+| - payment processing (2.9% + `$0.30`) | -`$1.53` |
+| - Printify sales tax (~half of orders) | -`$0.55` |
+| **= CONTRIBUTION** | **`$22.28`** |
+
+> **BREAKEVEN CPA `$22.28` · BREAKEVEN ROAS 1.90**
+> (1.86 with no Printify tax, 1.96 if every order is taxed)
+
+The 1.75 figure used all week was slightly generous but close enough that no
+call made on it was wrong.
+
+### Profitability
+
+**30 days: `$12,702.98` spend · 665 orders · `$28,276.55` · 2.23 ROAS ·
+`$19.10` CPA.** Contribution after ads **`$3.18`/order = ~`$2,113`/month**
+before fixed costs - a **7.5% net margin**.
+
+Holiday week re-read against the real line:
+
+| Day | CPA | Per order | Day total |
+| --- | --- | --- | --- |
+| Nov 27 | `$12.58` | **+`$9.70`** | **+`$485`** |
+| Nov 29 | `$14.82` | +`$7.46` | +`$395` |
+| Nov 30 | `$18.32` | +`$3.96` | +`$166` |
+| Nov 28 | `$19.52` | +`$2.76` | +`$108` |
+| **Dec 1** | `$20.93` | +`$1.35` | **+`$64`** |
+
+**Dec 1 was NOT a loss - it was a thin profit.** `$983` of spend earned `$64`.
+
+### NEW DECISION RULE (replaces all earlier breakeven estimates)
+
+| CPA | Verdict |
+| --- | --- |
+| under `$18` | strong - push |
+| `$18-22` | acceptable |
+| **over `$22.28`** | **losing money** |
+
+### TWO LEVERS LARGER THAN ANY AD OPTIMISATION FOUND THIS WEEK
+
+**1. Shipping loses `$1.64` per order.** He collects **`$4.45`** and pays
+Printify **`$6.09`** - **-`$1,091`/month**. Raising the shipping charge `$2`
+would add **`$1,330`/month, a 63% increase in total profit**, from one Shopify
+field. Will cost some conversion, so test - but no ad-side change discussed this
+week moves `$1,330`/month.
+
+**2. The Printify sales tax may be avoidable.** One order was charged `$1.11`,
+another `$0`. **If no resale certificate is on file with Printify**, he is paying
+sales tax on goods he resells. At ~`$0.55`/order that is **`$366`/month,
+`$4,400`/year.**
+
+Combined: **+`$1,696`/month against a current `$2,113`** - close to doubling
+profit without touching an ad.
+
+### Plus sizes are fine - stop worrying about them
+
+3XL sells at `$32.52` against `$11.04` cost = **`$21.48` margin**, vs L at
+`$29.02` against `$8.85` = `$20.17`. **3XL is his best-margin size.**
