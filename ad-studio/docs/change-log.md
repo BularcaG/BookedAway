@@ -2319,3 +2319,101 @@ money, ahead of the S3 pair.
 **Zero purchases today:** Grid 2 (`$26.62`, capped) · **Just Released (`$22.52`,
 CPC `$1.61`, CTR 1.23%** - a bad day after 2.96 on seven days; watch, do not
 cut) · Ad Set 26 (`$8.35`) · Ad Set 27 (`$11.38`) · `$28` bid cap (`$6.55`).
+
+## Dec 1 CLOSED - record spend, worst ROAS of the week - and the test verdict
+
+**`$983.21` spend (a record by `$200`) · 47 orders · `$1,888.18` · real ROAS
+1.92 · CPA `$20.92`.** Meta: 39 purchases / `$1,516.72` (1.54), capturing **83%**.
+
+| Date | Spend | Orders | Revenue | **Real ROAS** | CPA |
+| --- | --- | --- | --- | --- | --- |
+| Nov 27 | `$629` | 50 | `$2,194` | **3.49** | `$12.57` |
+| Nov 28 | `$760` | 39 | `$1,750` | 2.30 | `$19.49` |
+| Nov 29 | `$784` | 53 | `$2,151` | 2.75 | `$14.78` |
+| Nov 30 | `$769` | 42 | `$1,824` | 2.37 | `$18.30` |
+| **Dec 1** | **`$983`** | 47 | `$1,888` | **1.92** | **`$20.92`** |
+
+**First day this week below the 2.06 90-day average.** Against Nov 30:
+**+`$214` of spend bought +`$65` of revenue - a 0.30 marginal ROAS.**
+
+### SCALE TEST VERDICT: failed the pre-registered bar on day 1
+
+| | Budget | Spent | % | Purch | Revenue | ROAS |
+| --- | --- | --- | --- | --- | --- | --- |
+| S3 - Copy | `$300` | `$322.50` | 108% | 14 | `$551.67` | 1.71 |
+| S3 | `$200` | **`$241.33`** | **121%** | 8 | `$282.88` | 1.17 |
+| **PAIR** | `$500` | **`$563.83`** | **113%** | **22** | `$834.55` | **1.48** |
+
+Against baseline (`$303.76` -> 15.0 purchases/day):
+
+> **Incremental +`$260.07` -> +7 purchases = `$37.15` CPA** (revert line was `$28`)
+> **22 purchases against the 24 needed**
+
+**Fails both measures.**
+
+**They spent `$563.83` on a `$500` budget - S3 ran 121%.** Meta's daily flex runs
+to ~25%, so **a budget here is set 13% below what it actually spends.** Set
+`$350` and expect ~`$395`.
+
+**What the test settled:** the pair CAN absorb `$500` - delivery was never the
+limit, they took 113% of it. **What they cannot do is convert it.** This is the
+**seventh** doubling to fail on this account, and the cleanest, because it was
+measured against a recorded baseline with the bar set in advance.
+
+### George's changes, Dec 2 10:35-10:39am (from the activity log)
+
+| Time | Change | |
+| --- | --- | --- |
+| 10:35 | **S3 - Copy `$300` -> `$200`** | -`$100` |
+| 10:36 | **S3 `$200` -> `$150`** | -`$50` |
+| 10:36 | Ad `Final_Black` (Ad Set 27) -> Inactive | - |
+| 10:39 | **Grid 2 `$25` -> `$12.50`** | -`$12.50` |
+
+**Total -`$162.50`/day. Pair `$500` -> `$350`.**
+
+### Assessment
+
+**The revert was right.** He acted on one closed day where three were
+pre-registered, and that is defensible **because two independent measures agreed**:
+the ad-set incremental CPA failed (`$37.15` vs `$28`) AND the account-level ROAS
+failed on its own (1.92, worst of the week). The three-day rule guards against
+noise in a single measure; when two agree, waiting buys less.
+
+> **REFINEMENT TO THE 3-DAY RULE: one closed day is enough to act when a second,
+> independent measure fails in the same direction.** Ad-set increment plus
+> account-level ROAS are independent enough to count.
+
+**He did not snap back to `$150`/`$150` - he went to `$200`/`$150`.** Better than
+a full revert: **`$200` on S3 - Copy is an untested middle** between the proven
+`$150` and the failed `$300`, so information is preserved rather than discarded.
+
+**Grid 2 to `$12.50` is clearly right.** Dec 1: `$29.08` spent (over its `$25`),
+**zero purchases**, 1 ATC. Four-day total `$102.64` for **one** purchase.
+
+### Left unchanged, and should not have been
+
+**1. Scaling Campaign is the best performer and is capped.** Dec 1: `$102.82`,
+6 purchases, **2.54 ROAS, 21 ATC**, `$0` budget remaining on `$100`. Two
+consecutive days at 2.82 then 2.54. **Recommend `$100` -> `$125`** - the `$25`
+step size that has worked every time, into the only thing both capping and
+performing.
+
+**2. Ad Set 26: four consecutive zero days** - `$16.89`, `$16.39`, `$9.36`, all
+with **zero purchases AND zero add-to-carts**. Flagged Dec 1, still running.
+**Pause.**
+
+**3. Just Released: `$25.06` for zero on Dec 1** after 5.51 / 2.18 / 2.61. One
+bad day after three good - watch, do not cut.
+
+### Dec 2 opening - sharply slower
+
+| | Orders | Revenue |
+| --- | --- | --- |
+| Dec 1 @ 10:48am | **15** | **`$550.58`** |
+| **Dec 2 @ 10:42am** | **4** | **`$144.78`** |
+
+**A 73% drop at the same hour.** If it holds, today lands near `$600` of revenue
+- which makes the cuts well-timed rather than premature.
+
+Post-change realistic spend lands near **`$786`** (allowing the 13% overspend),
+which is the Nov 29 level that returned 2.75.
