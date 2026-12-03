@@ -2840,3 +2840,208 @@ At ~`$1,900`/day revenue that is **`$665-760`/day**; at `$1,200`/day it is
 
 **Prize: moving 43% -> 35% is a 5% vs 18% margin - on `$28k`/month, roughly
 `$1,400` vs `$5,000`.**
+
+---
+
+## 2026-12-02 — FATIGUE DECOMPOSED, CONCENTRATION RISK, EMAIL ECONOMICS
+
+George's own account of the arc: August breakout from ~`$20`/day ads with an
+unseen bestseller; explosion when cost caps/bid caps went from `$50` to `$200`;
+slow fatigue because he stopped adding designs; now plugging two gaps — designs
+and email. **All three parts check out against the data.**
+
+### Fatigue is real, and ~60% of it is fixable
+
+| Month | Spend | **CTR** | **CPC** | CPM | Freq |
+| --- | --- | --- | --- | --- | --- |
+| **August** | `$5,074` | **3.57%** | **`$0.22`** | `$7.90` | 2.24 |
+| September | `$7,849` | 2.48% | `$0.43` | `$10.68` | 2.25 |
+| October | `$5,674` | 2.30% | `$0.50` | `$11.45` | 2.16 |
+| November | `$12,011` | 2.18% | `$0.51` | `$11.08` | 2.04 |
+| Dec 1 | `$984` | **1.84%** | **`$0.63`** | `$11.64` | 1.23 |
+
+CTR **-49%**, CPC **+186%**, CPM **+47%** — monotonic every month.
+
+Since `CPC = CPM / (CTR x 10)`:
+- **CPM +47% = auction inflation, NOT fixable**
+- **CTR -39% = creative fatigue, FULLY fixable**
+
+> **~60% of the cost increase is self-inflicted creative fatigue, ~40% is market.**
+
+**Value of fixing it:** restoring 3.57% CTR at today's `$11.08` CPM gives a
+**`$0.31` CPC (-39%)**. November's ads would have been **`$7,313` not `$11,988`**
+-> profit **~`$6,100` instead of `$1,425`**; ads/rev **26.2%** instead of 42.9%.
+
+### Concentration risk (90-day product mix)
+
+| Product | Units | Revenue | Share |
+| --- | --- | --- | --- |
+| **Murder Capital** | **885** | **`$25,841`** | **63.6%** |
+| **Little Grey Cells** | 184 | `$5,351` | 13.2% |
+| One-Star Review | 67 | `$1,957` | 4.8% |
+| Charming Village | 42 | `$1,214` | 3.0% |
+| Cabot Cove | 42 | `$1,208` | 3.0% |
+| Rolling Ladder Bookshelf | 38 | `$1,117` | 2.8% |
+
+> **Two designs = 77% of the business. One = 64%.**
+
+**`S6 - Little Grey Cells` has sat at `$0` spend while the design does 13% of
+revenue as a passenger on Murder Capital's ads.** Cheapest available test —
+demand already measured. RECOMMENDED, NOT YET ACTIONED.
+
+### Email is worth 7x an ad order
+
+| | Revenue | Contribution | Ad cost | **Profit** |
+| --- | --- | --- | --- | --- |
+| Ad-driven order | `$42.52` | `$22.28` | `$19.10` | **`$3.18`** |
+| **Email order** | `$42.52` | `$22.28` | **`$0`** | **`$22.28`** |
+
+> **One email order = seven ad orders in profit.**
+
+`$1,000`/month needs either **45 email orders** or **315 ad orders**.
+**64 email orders/month doubles November's entire profit** (<10% of volume).
+At 20% of orders (~133/mo) = **~`$2,963`/month**.
+
+**Conclusion given to George: the ad account is not the machine, it's the fuel
+pump.** Four months of daily optimisation moved margin 3.1% -> 5.1%. Each of
+his two new bets is worth more than all of that combined.
+
+---
+
+## 2026-12-02 21:00 CT — S3 PAIR TEST: VERDICT, AND A CHECKOUT PROBLEM
+
+### Part 1 — the scale test is settled, George's revert was correct
+
+**Dec 1 CLOSED (pair, at `$300`/`$200`):**
+
+| Ad set | Spend | Purch | Value | ROAS |
+| --- | --- | --- | --- | --- |
+| S3 - Copy | `$322.74` | 14 | `$551.67` | 1.71 |
+| S3 | `$241.55` | 8 | `$282.88` | 1.17 |
+| **PAIR** | **`$564.29`** | **22** | **`$834.55`** | **1.48** |
+
+Baseline (4 closed days at `$150`/`$150`): `$303.76`/day, 15.0 purch, 1.94 ROAS.
+
+- Pre-registered bar: **24+ = keep, 22-23 = breakeven/revert, <22 = revert**
+  -> **22 purchases = revert band.**
+- **Incremental CPA = (`$564.29` - `$303.76`) / (22 - 15) = `$37.22`**
+  vs a `$28` revert line. **FAILED on both measures.**
+
+**George reverted Dec 2 morning (Power Editor):**
+
+| Time | Object | From | To |
+| --- | --- | --- | --- |
+| 10:35 AM | S3 - Copy | `$300` | `$200` |
+| 10:36 AM | S3 | `$200` | `$150` |
+| 10:39 AM | Grid 2 - Murder Capital | `$25` | `$12.50` |
+
+**Freed: `$162.50`/day.** (Also Dec 1 10:54 AM: COST CAP campaign `$150` -> `$100`.)
+
+> **This makes SEVEN consecutive failed budget-doubling attempts. The pattern is
+> now established beyond doubt: this account does not scale by raising budgets on
+> winners. Delivery was never the constraint — the pair spent 113% of budget on
+> day 1. Efficiency was.**
+
+**The pre-registered bar worked.** Setting the revert line BEFORE the test
+removed the judgement call. Keep doing this.
+
+### Part 2 — Dec 2 is not an ad problem. The checkout broke.
+
+**Account level:**
+
+| Date | Spend | Purch | Value | ROAS | CTR | CPC | CPM |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nov 29 | `$785.33` | 45 | `$1,852.46` | 2.36 | 1.85% | `$0.74` | `$13.66` |
+| Nov 30 | `$769.27` | 28 | `$1,080.86` | 1.41 | 1.80% | `$0.83` | `$14.87` |
+| Dec 1 | `$983.97` | 39 | `$1,516.72` | 1.54 | 1.84% | `$0.63` | `$11.64` |
+| Dec 2 (9pm) | `$630.08` | 15 | `$571.95` | **0.91** | **1.86%** | **`$0.60`** | **`$11.26`** |
+
+**Dec 2 has the BEST CTR, the BEST CPC and the BEST CPM of the four days.** The
+ads are working better than they have all week. Traffic volume is normal
+(771 sessions vs 787 on Nov 25).
+
+**The Shopify funnel, by day:**
+
+| Date | Sessions | **CR** | ATC | Reached checkout | Completed | **Completed/Reached** |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nov 25 (Wed) | 787 | 3.05% | 54 | 38 | 24 | 63.2% |
+| Nov 27 (BF) | 741 | 6.61% | 88 | 78 | 49 | 62.8% |
+| Nov 29 | 874 | 5.95% | 80 | 69 | 52 | 75.4% |
+| Nov 30 | 763 | 5.11% | 62 | 57 | 39 | 68.4% |
+| Dec 1 | 1,060 | 4.15% | 79 | 59 | 44 | 74.6% |
+| **Dec 2** | **771** | **2.20%** | 53 | 41 | **17** | **41.5%** |
+
+- **ATC rate is NORMAL**: 6.87% vs 6.86% on Nov 25. Not broken.
+- **Reached-checkout/ATC is NORMAL**: 77.4%, better than Nov 25's 70.4%.
+- **Completed/reached-checkout COLLAPSED: 74.6% -> 41.5%.**
+
+> **Customers are arriving at a normal rate, adding to cart at a normal rate,
+> reaching checkout at a normal rate, and then not paying. Conversion rate
+> 4.15% -> 2.20% in one day, and 2.20% is BELOW the pre-Black-Friday baseline
+> (3.05%, 3.25%).**
+
+**Both devices affected, so not a single-browser break:**
+
+| Device | Dec 1 CR | Dec 2 CR | Dec 1 compl. | Dec 2 compl. |
+| --- | --- | --- | --- | --- |
+| Mobile | 4.04% | **1.69%** | 36/45 = 80% | 11/21 = **52%** |
+| Desktop | 6.67% | **6.06%** | 8/13 = 62% | 6/19 = **32%** |
+
+**RULED OUT:**
+- Payment gateway failure — Shopify Payments processed all 19 cleanly
+- Missing/broken shipping rates — `$4.87`/order, highest of the window
+- Device-specific technical break — both mobile and desktop hit
+
+**NOT RULED OUT (George must check):**
+1. **Card declines** — these never appear as transactions, so analytics can't see them
+2. **A theme or app change deployed Dec 1-2**
+3. **`CYBER30` failing at checkout** — see below
+4. A top variant unpublished or unavailable
+
+### The CYBER30 anomaly
+
+| Code | Window | Depth | **Uses** |
+| --- | --- | --- | --- |
+| `BLACKFRIDAY` | Nov 27 - Nov 30 06:00Z | ~29% | **14** |
+| `CYBER30` | Nov 30 06:00Z - **Dec 3 06:00Z** | 30% | **1** |
+
+**Same discount depth. BLACKFRIDAY got 14 uses in 3 days; CYBER30 got 1 in 3
+days.** Either nobody has been told it exists, or it fails when applied.
+
+> **CYBER30 expires ~midnight tonight (Dec 3 06:00Z) having been used once.**
+
+`CHAPTER20` (evergreen 20%, 270 lifetime uses) is steady throughout — 4-7
+orders/day including Dec 2 — so codes in general still work.
+
+### Basket is also shrinking
+
+| Date | AOV | Items/order |
+| --- | --- | --- |
+| Nov 27 | `$39.27` | 1.40 |
+| Dec 1 | `$35.25` | 1.21 |
+| Dec 2 | **`$32.18`** | **1.11** |
+
+### THE SPEND DECISION FOR DEC 3
+
+Dec 2's ads/revenue is heading for **~75-85%** — far worse than the -30.6%
+margin band. But **cutting spend does not fix a checkout problem.** Order:
+fix the checkout, and hold spend down only while it's broken.
+
+| If, by Dec 3 morning... | Then set spend to |
+| --- | --- |
+| Checkout fixed, CR back to ~4% | **hold ~`$700`/day** (35-40% of trailing revenue) |
+| Still converting at ~2.2% | **cut to ~`$350`/day** |
+
+At a 2.20% CR, the 40-45% band requires ~`$336`/day. Spending `$700` into a
+half-converting checkout costs roughly **-`$330`/day**.
+
+> **CAVEAT: Dec 2 was read at 9pm with ~3 hours left. Checkout completion lags
+> within the day, so 41.5% is somewhat understated. But a 33-point gap is far
+> too large for a 3-hour lag alone, and the closed day must be re-read before
+> the number is treated as final.**
+
+### RULE ADDED
+
+> **When ROAS falls while CTR, CPC and CPM all IMPROVE, the problem is not in the
+> ad account. Check the store funnel before touching a single budget.** Four days
+> of budget decisions were made on a metric that was being driven by the checkout.
